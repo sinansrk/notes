@@ -1,0 +1,59 @@
+    body {
+      background-color: #f8f9fa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .modal-dialog {
+      max-width: 600px;
+    }
+
+    .modal-content {
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+      border: none;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      background: linear-gradient(90deg, #198754, #20c997);
+      color: white;
+      border-bottom: none;
+    }
+
+    .modal-body {
+      max-height: 250px; 
+      overflow-y: auto;
+      font-size: 1rem;
+      color: #212529;
+      padding: 1.5rem;
+    }
+
+    .modal-body::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .modal-body::-webkit-scrollbar-thumb {
+      background-color: rgba(25, 135, 84, 0.4);
+      border-radius: 3px;
+    }
+
+    .modal-footer {
+      background-color: #f1f3f5;
+      border-top: none;
+    }
+
+    .btn-secondary {
+      background-color: #198754;
+      border: none;
+    }
+
+    .btn-secondary:hover {
+      background-color: #157347;
+    }
+
+    .text-muted {
+      font-size: 0.85rem;
+    }

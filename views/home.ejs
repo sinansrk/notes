@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Page</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+
+
+</head>
+
+<body>
+
+  <header>
+    <h1>Welcome To Notes</h1>
+  </header>
+
+  <div class="main">
+    <form action="/add" method="post" class="form">
+      <input class="input" type="text" name="input" placeholder="Write note..." required>
+      <button class="btn btn-success btn-block">ADD</button>
+    </form>
+  </div>
+
+  <table class="table table-hover text-center align-middle">
+    <thead>
+      <tr>
+        <th scope="col">Text</th>
+        <th scope="col">Date</th>
+        <th scope="col">Delete</th>
+        <th scope="col">View</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% text.forEach(function(note){ %>
+        <tr>
+          <td><%= note.note %></td>
+          <td><%= new Date(note.id).toLocaleString() %></td>
+          <td><a class="btn btn-danger btn-sm px-3" href="/delete/<%=note.id%>">Delete</a></td>
+          <td><a href="/view/<%= note.id %>" class="btn btn-warning btn-sm px-3">View</a></td>
+        </tr>
+      <% }); %>
+    </tbody>
+  </table>
+
+  <footer>
+    <p> Re(A)member When You Want </p>
+  </footer>
+
+</body>
+</html>

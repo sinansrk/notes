@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Note</title>
+  <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/view-style.css">
+
+
+</head>
+<body>
+  <div class="modal show d-block" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Note Details</h5>
+          <a href="/" class="btn-close" aria-label="Close"></a>
+        </div>
+        <div class="modal-body">
+          <p><%= note.note %></p>
+          <p class="text-muted"><%= new Date(note.id).toLocaleString() %></p>
+        </div>
+        <div class="modal-footer">
+          <a href="/" class="btn btn-secondary">Close</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
